@@ -1,5 +1,5 @@
 s = int(input())
-if 0 < s <= 18:
+if 0 <= s <= 17:
     print("child")
-else:
+elif 18 <= s <= 100:
     print('adult')
